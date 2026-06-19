@@ -1,0 +1,9 @@
+[project]
+name = "concurrent-task-scheduler"
+version = "1.0.0"
+description = "A thread-safe priority task scheduler demonstrating multi-threading, synchronization, retries, and metrics."
+requires-python = ">=3.10"
+authors = [{ name = "Devika P" }]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
